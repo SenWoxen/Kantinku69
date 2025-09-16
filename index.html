@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kantin Digital SMKN 69</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-school-name">
+                <h1>SMKN 69</h1>
+            </div>
+            <div class="loading-logo">
+                <h2>Kantinku <span>69</span></h2>
+            </div>
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+                <div class="loading-text">Memuat...</div>
+            </div>
+            <div class="loading-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="SMKN 69 LOGO.jpg" alt="SMKN 69 Logo">
+                <h1>Kantinku <span>69</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Selamat Datang di Kantin SMKN 69</h1>
+                <p>Nikmati berbagai makanan dan minuman lezat dengan harga terjangkau. Pesan sekarang dan ambil di counter kantin!</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn primary">Lihat Menu</a>
+                    <a href="#contact" class="btn secondary">Hubungi Kami</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="Bangunan Sekolah SMKN 69.jpeg" alt="Kantin SMKN 69">
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <div class="promo-text">
+                    <h3>PROMO SPESIAL!</h3>
+                    <p>Diskon 20% untuk semua menu hari ini! Promo terbatas, buruan pesan sekarang!</p>
+                </div>
+                <div class="promo-timer">
+                    <div class="timer-item">
+                        <span class="timer-number">23</span>
+                        <span class="timer-label">Jam</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number">59</span>
+                        <span class="timer-label">Menit</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number">45</span>
+                        <span class="timer-label">Detik</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="menuSearch" placeholder="Cari menu favorit Anda..." class="search-input">
+                    <button class="search-clear" id="clearSearch">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="search-filters">
+                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn" data-filter="makanan">Makanan</button>
+                    <button class="filter-btn" data-filter="minuman">Minuman</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Menu Kami</h2>
+                <p>Pilih makanan dan minuman favorit Anda</p>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item" data-id="1">
+                    <div class="menu-image">
+                        <img src="Cheesecake oreo.png" alt="Cheesecake">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Cheesecake Oreo</h3>
+                        <p>Kue keju lembut dengan lapisan biskuit renyah serta tambahan toping oreo</p>
+                        <div class="menu-price">
+                            <span class="price">Rp 6.000</span>
+                            <button class="view-details">Lihat Detail</button>
+                            <button class="add-to-cart">Tambah ke Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-id="2">
+                    <div class="menu-image">
+                        <img src="Dimsum Keju.png" alt="Dimsum Keju">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Dimsum Keju</h3>
+                        <p>Dimsum dengan isian keju yang lezat dan juicy</p>
+                        <div class="menu-price">
+                            <span class="price">Rp 10.000</span>
+                            <button class="view-details">Lihat Detail</button>
+                            <button class="add-to-cart">Tambah ke Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-id="3">
+                    <div class="menu-image">
+                        <img src="Es Lumut Mangga Job Edu Fair.jpeg" alt="Es Lumut Mangga">
+                    </div>
+                    <div class="menu-info">
+                        <h3>Es Lumut Mangga</h3>
+                        <p>Minuman segar dengan cita rasa mangga dan lumut pandan</p>
+                        <div class="menu-price">
+                            <span class="price">Rp 6.000</span>
+                            <button class="view-details">Lihat Detail</button>
+                            <button class="add-to-cart">Tambah ke Keranjang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order Section -->
+    <section id="about" class="how-to-order">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cara Memesan</h2>
+                <p>Ikuti langkah-langkah berikut untuk memesan makanan</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Pilih Menu</h3>
+                    <p>Pilih makanan atau minuman yang Anda inginkan dari menu kami</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Tambah ke Keranjang</h3>
+                    <p>Klik tombol "Tambah ke Keranjang" untuk menambahkan item</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Checkout</h3>
+                    <p>Selesaikan pesanan Anda dan bayar di counter kantin</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>Ambil Pesanan</h3>
+                    <p>Ambil pesanan Anda di counter kantin SMKN 69</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial">
+        <div class="container">
+            <div class="section-header">
+                <h2>Testimoni Pelanggan</h2>
+                <p>Apa kata pelanggan kami tentang kantin SMKN 69</p>
+            </div>
+            <div class="testimonials">
+                <div class="testimonial-item">
+                    <div class="testimonial-image">
+                        <img src="Jefri Nichol.jpg" alt="Pelanggan 1">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Pesen makanan lewat Kantinku69 bikin makin gampang! Auto jadi mewing sigma skibidi kaya gua."</p>
+                        <h4>Jefri Nichol</h4>
+                        <span>Siswa SMKN 69</span>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-image">
+                        <img src="Angga Yunanda.jpg" alt="Pelanggan 2">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Es lumut mangga nya seger bet, cocok buat cuaca kalo lagi panas!."</p>
+                        <h4>Angga Yunanda</h4>
+                        <span>Siswa SMKN 69</span>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-image">
+                        <img src="Davina-Karamoy-berhijab-Instagram.jpg" alt="Pelanggan 3">
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Enak enak banget sumpah makanan di kantin Namsel! Lu semua harus cobain sih."</p>
+                        <h4>Davina Karamoy</h4>
+                        <span>Siswi SMKN 69</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hubungi Kami</h2>
+                <p>Ada pertanyaan? Jangan ragu untuk menghubungi kami</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Alamat</h3>
+                            <p>SMKN 69 Jakarta<br>Jl. Radjiman Widyodiningrat Rawabadung RT 007 RW 007, Jatinegara, Kec. Cakung, Kota Jakarta Timur, DKI Jakarta.</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Telepon</h3>
+                            <p>0858-9064-0040</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info:@tensijatwo_</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Jam Operasional</h3>
+                            <p>Senin - Jumat: 09:00 - 14:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" placeholder="Subjek" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Pesan Anda" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3><i class="fas fa-envelope"></i> Tetap Terhubung</h3>
+                    <p>Dapatkan update menu terbaru dan promo spesial langsung di email Anda!</p>
+                </div>
+                <div class="newsletter-form">
+                    <div class="newsletter-input-wrapper">
+                        <input type="email" placeholder="Masukkan email Anda..." class="newsletter-input">
+                        <button class="newsletter-btn">
+                            <i class="fas fa-paper-plane"></i> Subscribe
+                        </button>
+                    </div>
+                    <p class="newsletter-note">* Kami tidak akan spam email Anda</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Kantinku <span>69</span></h2>
+                    <p>Kantin digital SMKN 69 Jakarta</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Link Cepat</h3>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Ikuti Kami</h3>
+                    <div class="social-icons">
+                        <a href="https://facebook.com/SMKN69.JAKARTA" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/tensijatwo_" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/smkn69jakarta" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com/@smkn69jakarta25" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WEB KANTIN SMKN 69. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart -->
+    <div id="shoppingCart" class="cart-container">
+        <div class="cart-header">
+            <h2>Keranjang Belanja</h2>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <p class="empty-cart">Keranjang belanja Anda kosong</p>
+        </div>
+        <div class="cart-total">
+            <h3>Total: Rp <span id="cartTotal">0</span></h3>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content payment-modal">
+            <span class="close-modal">&times;</span>
+            <h2>Pilih Metode Pembayaran</h2>
+            <div class="payment-options">
+                <div class="payment-option" data-method="cash">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Bayar di Counter</h3>
+                    <p>Bayar langsung di counter kantin SMKN 69</p>
+                </div>
+                <div class="payment-option" data-method="qris">
+                    <i class="fas fa-qrcode"></i>
+                    <h3>QRIS</h3>
+                    <p>Scan QR code untuk pembayaran digital</p>
+                    <div class="qris-qr" id="qrisQR" style="display: none;">
+                        <img src="qris.jpg" alt="QRIS QR Code">
+                        <p>Scan kode QR ini dengan aplikasi e-wallet Anda</p>
+                    </div>
+                </div>
+            </div>
+            <div class="payment-actions">
+                <button class="btn secondary" id="cancelPayment">Batal</button>
+                <button class="btn primary" id="confirmPayment" disabled>Konfirmasi Pembayaran</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Food Info Modal -->
+    <div id="foodInfoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="food-details">
+                <!-- Food details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay" class="overlay"></div>
+
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
